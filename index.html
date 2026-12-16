@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inkwell Book Corner, a small book store website made for the ME-15-A ICT semester project">
+  <title>Inkwell Book Corner | Home</title>
+  <!-- External stylesheet shared by every page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header with the store name and the navigation menu -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="Inkwell Book Corner logo" width="40" height="40">
+        <span>Inkwell Book Corner</span>
+      </a>
+      <!-- Button that opens the menu on small screens (handled in js/main.js) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="active">Home</a>
+        <a href="pages/books.html">Books and Prices</a>
+        <a href="pages/order.html">Order a Book</a>
+        <a href="pages/about.html">About Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero section with the main image -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Every good story starts on a shelf</h1>
+          <p>
+            Inkwell Book Corner is a small neighbourhood book store in Islamabad.
+            We sell novels, science books, Urdu literature and textbooks for
+            students, and we can order any book you cannot find on our shelves.
+          </p>
+          <a class="btn" href="pages/books.html">Browse our books</a>
+        </div>
+        <img class="hero-image" src="images/bookshelf.svg" alt="Illustration of a wooden bookshelf full of colourful books">
+      </div>
+    </section>
+
+    <!-- Short introduction to the store -->
+    <section class="container section">
+      <h2>Welcome to our store</h2>
+      <p>
+        This website lets you see which books we have in stock, check their prices,
+        and send us an order request online. Students get a 10 percent discount on
+        all textbooks when they show their student card at the counter.
+      </p>
+
+      <!-- Three feature cards -->
+      <div class="cards">
+        <div class="card">
+          <h3>Wide collection</h3>
+          <p>More than 2,000 titles in English and Urdu, from classic novels to engineering textbooks.</p>
+        </div>
+        <div class="card">
+          <h3>Fair prices</h3>
+          <p>Clear prices in rupees with a student discount on every textbook.</p>
+        </div>
+        <div class="card">
+          <h3>Order online</h3>
+          <p>Fill in our order form and we will keep the book ready for pickup or delivery.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Group member names (required on the home page) -->
+    <section class="container section team">
+      <h2>Our team</h2>
+      <p>This website was designed and built by Group XX of ME-15-A.</p>
+      <ul class="team-list">
+        <li><strong>Muhammad Abdullah</strong> (Group Leader)</li>
+        <li><strong>Member 2 Name</strong></li>
+        <li><strong>Member 3 Name</strong></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Footer, the year is filled in by js/main.js -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Inkwell Book Corner. Made for the Applications of ICT semester project, ME-15-A, IST.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

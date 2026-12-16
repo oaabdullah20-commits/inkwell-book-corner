@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inkwell Book Corner | Books and Prices</title>
+  <!-- Same external stylesheet as the home page, one folder up -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header and navigation, same on every page -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">
+        <img src="../images/logo.svg" alt="Inkwell Book Corner logo" width="40" height="40">
+        <span>Inkwell Book Corner</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="../index.html">Home</a>
+        <a href="books.html" class="active">Books and Prices</a>
+        <a href="order.html">Order a Book</a>
+        <a href="about.html">About Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Books and Prices</h1>
+    <p>
+      Here is a list of the books we have in the store right now. Prices are in
+      Pakistani rupees. Type in the search box to find a book by its title,
+      author or category.
+    </p>
+
+    <!-- Search box, the filtering is done in js/books.js -->
+    <label for="searchBox" class="search-label">Search books</label>
+    <input type="text" id="searchBox" class="search-box" placeholder="Type a title, author or category">
+    <p id="resultCount" class="result-count"></p>
+
+    <!-- Main price table -->
+    <div class="table-wrap">
+      <table id="bookTable">
+        <caption>Inkwell Book Corner price list, December 2026</caption>
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>Price (Rs.)</th>
+            <th>In Stock</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Pride and Prejudice</td><td>Jane Austen</td><td>Classic Novel</td><td>950</td><td class="yes">Yes</td></tr>
+          <tr><td>2</td><td>To Kill a Mockingbird</td><td>Harper Lee</td><td>Classic Novel</td><td>1,200</td><td class="yes">Yes</td></tr>
+          <tr><td>3</td><td>The Alchemist</td><td>Paulo Coelho</td><td>Fiction</td><td>1,100</td><td class="yes">Yes</td></tr>
+          <tr><td>4</td><td>Aag Ka Darya</td><td>Qurratulain Hyder</td><td>Urdu Literature</td><td>1,500</td><td class="no">No</td></tr>
+          <tr><td>5</td><td>Raja Gidh</td><td>Bano Qudsia</td><td>Urdu Literature</td><td>1,350</td><td class="yes">Yes</td></tr>
+          <tr><td>6</td><td>A Brief History of Time</td><td>Stephen Hawking</td><td>Science</td><td>1,800</td><td class="yes">Yes</td></tr>
+          <tr><td>7</td><td>Engineering Mechanics, Statics</td><td>R. C. Hibbeler</td><td>Textbook</td><td>3,200</td><td class="yes">Yes</td></tr>
+          <tr><td>8</td><td>Thermodynamics, An Engineering Approach</td><td>Cengel and Boles</td><td>Textbook</td><td>3,600</td><td class="no">No</td></tr>
+          <tr><td>9</td><td>Atomic Habits</td><td>James Clear</td><td>Self Help</td><td>1,650</td><td class="yes">Yes</td></tr>
+          <tr><td>10</td><td>Harry Potter and the Philosopher's Stone</td><td>J. K. Rowling</td><td>Fiction</td><td>1,400</td><td class="yes">Yes</td></tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="6">Students get 10 percent off every textbook. Prices may change without notice.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <!-- Second, smaller table with the store timings -->
+    <h2>Store timings</h2>
+    <div class="table-wrap">
+      <table class="small-table">
+        <thead>
+          <tr><th>Day</th><th>Opening time</th><th>Closing time</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday to Thursday</td><td>10 AM</td><td>9 PM</td></tr>
+          <tr><td>Friday</td><td>3 PM</td><td>10 PM</td></tr>
+          <tr><td>Saturday and Sunday</td><td>11 AM</td><td>10 PM</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Inkwell Book Corner. Made for the Applications of ICT semester project, ME-15-A, IST.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/books.js"></script>
+</body>
+</html>
