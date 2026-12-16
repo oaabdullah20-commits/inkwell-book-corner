@@ -5,7 +5,7 @@
 
 /* ---------- Colours used across the site ---------- */
 :root {
-  --brown: #5a3e2b;       /* header, buttons */
+  --green: #5a3e2b;       /* header, buttons */
   --cream: #fbf6ee;       /* page background */
   --gold: #c8963e;        /* highlights */
   --text: #2b2b2b;        /* normal text */
@@ -27,12 +27,12 @@ body {
 }
 
 h1, h2, h3 {
-  color: var(--brown);
+  color: var(--green);
   line-height: 1.25;
 }
 
 a {
-  color: var(--brown);
+  color: var(--green);
 }
 
 /* Keeps content in the middle of wide screens */
@@ -48,7 +48,7 @@ a {
 
 /* ---------- Header and navigation ---------- */
 .site-header {
-  background: var(--brown);
+  background: var(--green);
   color: var(--light);
 }
 
@@ -121,7 +121,7 @@ a {
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-block;
-  background: var(--brown);
+  background: var(--green);
   color: var(--light);
   border: none;
   padding: 10px 22px;
@@ -209,7 +209,7 @@ table {
 caption {
   font-weight: bold;
   padding: 8px;
-  color: var(--brown);
+  color: var(--green);
 }
 
 th, td {
@@ -219,7 +219,7 @@ th, td {
 }
 
 th {
-  background: var(--brown);
+  background: var(--green);
   color: var(--light);
 }
 
@@ -335,7 +335,7 @@ textarea {
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: var(--brown);
+  background: var(--green);
   color: var(--light);
   text-align: center;
   padding: 18px;
@@ -356,7 +356,7 @@ textarea {
     top: 64px;
     left: 0;
     right: 0;
-    background: var(--brown);
+    background: var(--green);
     padding: 10px 5%;
     z-index: 10;
   }
