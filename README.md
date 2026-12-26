@@ -9,8 +9,8 @@ Inkwell Book Corner is a website for a neighbourhood book store in Islamabad. Vi
 ## Group members
 
 - Muhammad Abdullah (Group Leader)
-- Member 2 Name
-- Member 3 Name
+- Muhammad Haider Ali
+- Fahad  Shafiq
 
 ## Live website
 
